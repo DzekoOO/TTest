@@ -1,0 +1,282 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+.header{
+    background-color:#3F6D69;
+    height: 58px;
+    display: flex;
+    justify-content: space-around;
+}
+.header-prvi{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    color: white;
+    font-family:'Poppins',sans-serif;
+}
+.header-drugi{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+.Navigacija{
+    height: 110px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+
+}
+ul{
+    list-style: none;
+    font-size:15px;
+    font-family:'Poppins',sans-serif;
+    color:#3F6D69;
+}
+li{
+    float: left;
+    margin-left: 30px;
+}
+li a{
+    text-decoration: none;
+    color: #3F6D69;
+}
+li a:hover{
+    color: #719996;
+}
+.navigacija-meni{
+    display: flex;
+    align-items: center;
+}
+.slajder-slika{
+    position: relative;
+}
+.slajder-h1{
+    position: absolute;
+    margin-top: -300px;
+    margin-left: 42%;
+    color: white;
+    font-family:'Poppins',sans-serif; /* zanima me laksi nacin pozicioniranja h1,mislim da ovaj dobar nije zbog responzivnosti sajta*/
+}
+.podaci-text{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    padding-left: 25px;
+    color:#203656;
+    font-family:'Poppins',sans-serif;
+    p{
+        color:black;
+    }
+}
+.podaci-telefon{
+    display: flex;
+    align-items: center;
+}
+.podaci-email{
+    display: flex;
+    align-items: center;
+}
+.podaci-lokacija{
+    display: flex;
+    align-items: center;
+}
+.podaci{
+    display: flex;
+    justify-content: space-evenly;
+    padding-top: 50px;
+}
+.podaci-p{
+    margin-top:-10px;
+}
+.write{
+    font-family:'Poppins',sans-serif;
+    color: #3F6D69;
+    padding-left: 180px;
+}
+.white-input{
+    display: flex;
+    justify-content: space-evenly;
+     input{
+    width: 455px;
+    height: 61px;
+    border:solid 2px #359A91;
+    border-radius:25px;
+    font-size:25px;
+    font-family:'Poppins',sans-serif;
+    }
+    input::placeholder{
+        color: #359A91;
+        padding-left:40px;
+    }
+    
+}
+.white-tekst{
+    input{
+    width:1060px;
+    height:304px;
+    border: solid 2px #359A91;
+    border-radius: 19px;
+    font-size:25px;
+    font-family:'Poppins',sans-serif;
+    margin-top:40px;
+    margin-left: 156px;
+    }
+    input::placeholder{
+        color: #359A91;
+      /*neuspevam da poziciniram u gornji levi ugao*/
+    }
+}
+.offices{
+    h1{
+        color:#3F6D69;
+        text-align: center;
+        font-family:'Poppins',sans-serif;
+    }
+    p{
+        font-family: 'Poppins',sans-serif;
+        text-align: center;
+    }
+}
+
+
+.telo-7{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly; 
+    padding-top: 50px;
+}
+.telo-7-kocka1{
+    width:305px;
+    height: 287px;
+    background-color: #FFFFFF;
+    font-size: 25px;
+    font-family:'Poppins', sans-serif;
+    border: solid 1px black;   
+    p{
+        margin-left: 40px;
+    }
+}
+.telo-7-kocka1-h2{
+    color: #3F6D69;
+    margin-left: 40px;
+}
+.telo-7-kocka2{
+    width:305px;
+    height: 287px;
+    background-color: #FFFFFF;
+    font-size: 25px;
+    font-family:'Poppins', sans-serif;
+    border: solid 1px black;  
+    p{
+        margin-left: 40px;
+    }
+}
+.telo-7-kocka3{
+    width:305px;
+    height: 287px;
+    background-color: #FFFFFF;
+    font-size: 25px;
+    font-family:'Poppins', sans-serif;
+    border: solid 1px black;
+    p{
+        margin-left: 40px;
+    }
+}
+.signup{
+     background-color: #3F6D69;
+     font-family:'Poppins', sans-serif;
+     text-align: center;
+     color: white;
+     padding: 40px;
+     margin-top: 100px;
+}
+.signup-input{
+    background-color: #3F6D69;
+    border: solid white  1px;
+    width: 220px;
+    height: 30px;
+    font-family:'Poppins', sans-serif;
+}
+.signup-b{
+    height: 35px;
+    margin-left: -5px;
+    color: #3F6D69;
+    width: 70px;
+}
+.signup-p{
+    margin-top: -20px;
+}
+.signup-input{
+    color: white;
+    
+}
+
+.fother{
+    width: 100%;
+    height:356px;
+    background-color:#8D8D8D;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+}
+.footheer-contact{
+    font-family:'Poppins', sans-serif;
+    color: #FFFFFF;
+}
+.contact-phone{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+.contact-email{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+.contact-location{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+.foother-socialm{
+    color: #FFFFFF;
+    font-family:'Poppins', sans-serif;
+}
+.foother-h1{
+    color: #FFFFFF;
+    font-family:'Poppins', sans-serif;
+}
+@media(max-width:600px){
+    .Navigacija{
+        display:flex;
+        flex-direction: column;
+    }
+    .navigacija-meni{
+        display:block;
+
+    }
+    .slajder{
+        display: flex;
+        flex-direction: column;
+    }
+    .podaci{
+        flex-wrap: wrap;
+    }
+    .white-sve{
+        display: flex;
+        flex-direction: column;
+        margin-top: 50px;
+
+    }
+    .telo-7{
+        flex-wrap: wrap;
+        margin: 10px;
+    }
+    .img{
+          display: flex;
+        flex-direction: column;
+    }
+}

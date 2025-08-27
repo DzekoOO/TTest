@@ -1,0 +1,414 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+.zaglavlje{
+    width: 100%;
+    height: 71px;
+    background-color: #3F6D69;
+    display: flex;
+    flex-direction: row;
+    justify-content:space-around;
+    align-items: center;  /* problem je sto ne znam elemente da rasporedim kako treba*/
+}
+.zaglavljelevo,.zaglavljedesno{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+#zaglavlje-p{
+    font-family:'Poppins', sans-serif;
+    width: 203px;
+    height: 27px;
+    font-size: 18px;
+    color:#FFFFFF;
+}
+
+.meni{
+    
+    width: 100%;
+    height: 105px;
+    background-color: #FFFFFF;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;/*takodje problem sa rasporedjivanjem elemenata*/
+}
+meni-lista:hover{
+    list-style-type: none;
+}
+#meni-lista{
+    display: flex;
+    width: 503px;
+    height: 23px;
+    list-style: none;
+    justify-content: space-evenly;/*takodje problem sa rasporedjivanjem elemenata*/
+    font-family: 'Poppins', sans-serif;
+    color: #3F6D69;
+    style:bold;
+    align-items: center;
+}
+.menilevi,.menidesni{              /*Opacity za vidljivost elementa (providnost)*/
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+.glavno-telo{
+    width: 100%;
+    height: 700px;
+}
+.telo{
+    width: 100%;
+    height: 664px;
+    
+}
+.telo-senka{
+    position: absolute;
+    left: 0px;
+}
+.telo-p{
+    font-size: 70px;
+    font-family:'Poppins', sans-serif ;
+    position: absolute;
+    top: 300px;
+    left: 200px;
+    color: #FFFFFF;
+}
+.telo-p2{
+    font-size: 70px;
+    font-family:'Poppins', sans-serif ;
+    position: absolute;
+    top: 380px;
+    opacity: 70%;
+    left: 400px;   
+    background-color: #3F6D69;
+    color: #FFFFFF;
+}
+.telo-p3{
+    font-family:'Poppins', sans-serif ;
+    position: absolute;
+    top:550px;
+    left:200px;
+    font-size:20px;
+    color: #FFFFFF;
+}
+.telo-2-1{
+    margin-top:0px;
+    padding: 80px;
+    width: 32%;
+    height: 700px;
+    
+}
+.telo2-p{
+    font-family:'Poppins', sans-serif ;
+    font-size: 64px;
+    color: #3F6D69;
+}
+.telo2-p2{
+    font-family:'Poppins', sans-serif ;
+    font-size:24px ;
+    width: 395px;
+    height: 321px;
+    color: #3F6D69;
+}
+.telo-2botton{
+    width:118px;
+    height:49px;
+    background-color: #3F6D69;
+    color: #FFFFFF;
+    font-size: 25px;
+    border-radius: 10px;
+    border: none;
+}
+.telo-2-slike{
+    width: 68%;
+    height:810px ;
+    padding-top: 50px;
+}
+.telo-2-slike-12{
+    display: flex;
+    justify-content: space-evenly;
+    align-items:baseline;
+    flex-direction: row;
+    
+}
+.telo-2-slike-34{
+    display: flex;
+    flex-direction: row;
+    justify-content:space-evenly ;
+    padding-top:20px;
+}
+.telo-2{
+    display: flex;
+    flex-direction: row;
+    padding-top:10px ;
+}
+.telo-3-h1{
+    font-size:64px;
+    font-family:'Poppins', sans-serif ;
+    text-align: center;
+    color: #3F6D69;
+    height: 96px;
+}
+.telo-3-1-text{
+    width:414px;
+    height:382px;
+    font-family:'Poppins', sans-serif ;
+    color: #3F6D69;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.telo-3-1{
+    display:flex;
+    flex-direction: row;
+    justify-content: center;
+}
+.telo-3-2-text1{
+    width:414px;
+    height:382px;
+    font-family:'Poppins', sans-serif ;
+    color: #3F6D69;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+
+}
+.telo-3-2-text2{
+    width:414px;
+    height:382px;
+    color: #3F6D69;
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+}
+.telo-3-2{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+
+}
+.telo-3-button{
+    height: 110px;
+    display: flex;
+    justify-content: center;
+    padding-top: 50px;
+}
+.telo-3-button-1{
+    width:135px;
+    height: 58px;
+    background-color: #3F6D69;
+    font-family:'Poppins', sans-serif;
+    border: none;
+    border-radius: 10px;
+    font-size: 25px;
+    color: #FFFFFF;
+}
+.telo-4{
+    height: 700px;
+    display: flex;
+    align-items: center;
+
+}
+.telo-4-slike{
+    display: flex;
+    align-items: center;
+}
+.telo-5-naslov{
+    height: 250px;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+.telo-5-naslovh1{
+    font-size:64px;
+    font-family:'Poppins', sans-serif ;
+    color: #3F6D69;
+}
+.telo-5-naslovp{
+    color: #3F6D69;
+    font-family:'Poppins', sans-serif ;
+    font-size:36px;
+}
+.telo-5-1{
+    width: 414px;
+    height: 800px;
+}
+.telo-5-1-1p{
+    font-size: 11px;
+    font-family:'Poppins', sans-serif;
+    color: #3F6D69;
+    margin-top: 10px;
+}
+.telo-5-1-slika{
+    width:414px;
+    height:381px;
+    position: relative;
+    display: inline-block;
+
+}
+.telo-5-1-slicice{
+    position: absolute;
+    background-color: #3F6D69;
+    left: 100px;
+    top:360px;
+    left: 350px;   /*nastavicemo sa slicicama*/
+}
+.telo-5-1-h1{
+    color: #3F6D69;
+    font-size: 36px;
+    font-family:'Poppins', sans-serif;
+    margin-top: 40px;
+}
+.telo-5-1-2p{
+    font-size:27px;
+    color: #3F6D69;
+    font-family:'Poppins', sans-serif;
+    margin-top: 40px;
+}
+.telo-5-1-button{
+    width:197px;
+    height:58px;
+    background-color: #3F6D69;
+    color: #FFFFFF;
+    font-family:'Poppins', sans-serif;
+    font-size:25px;
+    border: none;
+    border-radius: 10px;
+    margin-top: 50px;
+}
+.pet{
+    display: flex;
+    flex-direction: row;
+    justify-content:space-evenly
+}
+.telo-6-h1{
+    font-family:'Poppins', sans-serif;
+    color: #3F6D69;
+    text-align: center;
+    padding: 50px;
+}
+.telo-6{
+    width: 100%;
+    height: 150px;
+}
+.telo-7{
+    width: 100%;
+    height: 400px;
+    position: relative;
+}
+.telo-7-pozadina{
+    width:994px;
+    height:400px;
+    background-color: #3F6D69;
+    margin-left: 250px;
+}
+.telo-7-pozadina-slicice{
+    display: flex;
+    flex-direction: row;
+    padding-top: 10px;
+}
+.telo-7-kocka1{
+    width:305px;
+    height: 287px;
+    background-color: #FFFFFF;
+    font-size: 25px;
+    font-family:'Poppins', sans-serif;
+    border: solid 1px black;
+    position: absolute;
+    left: 100px;
+    
+      
+}
+.telo-7-kocka1-h2{
+    color: #3F6D69;
+}
+.telo-7-kocka2{
+    width:305px;
+    height: 287px;
+    background-color: #FFFFFF;
+    font-size: 25px;
+    font-family:'Poppins', sans-serif;
+    border: solid 1px black;
+    position: absolute;
+    left: 530px;
+    
+    
+}
+.telo-7-kocka3{
+    width:305px;
+    height: 287px;
+    background-color: #FFFFFF;
+    font-size: 25px;
+    font-family:'Poppins', sans-serif;
+    border: solid 1px black;
+    position: absolute;
+    left: 969px;
+}
+.telo-8{
+    width: 100%;
+    height: 293px;
+    background-color: #3F6D69;
+    text-align: center;
+    padding-top: 100px;
+}
+.telo-8-h1{
+    font-size:45px;
+    font-family:'Poppins', sans-serif;
+    color: #FFFFFF;
+}
+.telo-8-input{
+    border:solid 1px white;
+    background-color: #3F6D69;
+    width:284px;
+    height:59px;
+    font-size:26px;
+}
+.telo-8-button{
+    width:139px;
+    height:61px;
+    font-size: 26px;
+    color: #3F6D69;
+    background-color: #FFFFFF;
+    border: none;
+}
+.foother{
+    width: 100%;
+    height:356px;
+    background-color:#3F3F3F;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+}
+.footheer-contact{
+    font-family:'Poppins', sans-serif;
+    color: #FFFFFF;
+}
+.contact-phone{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+.contact-email{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+.contact-location{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+.foother-socialm{
+    color: #FFFFFF;
+    font-family:'Poppins', sans-serif;
+}
+.foother-h1{
+    color: #FFFFFF;
+    font-family:'Poppins', sans-serif;
+}
